@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+body{
+    background-color: lightgoldenrodyellow;
+    font-family: sans-serif;
+    
+}
+
+.hidden {
+    display: none;
+}
+
+input{
+    border-radius: 10px;
+    border-style: none;
+    border: solid lightblue 3px;
+}
+
+.menu{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 300px;
+  height: 300px;
+  border: 3px solid black;
+  border-radius: 30px;
+  color: black;
+  background-color: white;
+  transform: translate(-50%, -50%);
+
+  display: flex;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.header{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    font-size: 50px;
+    font-style: italic;
+}
+
+.book{
+    background-color: white;
+    width: 180px;
+    height: 200px;
+    border: solid 2px black;
+    border-radius: 20px;
+    display: grid;
+    grid-template-rows: repeat(5, 1fr);
+    justify-content: center;
+    align-content: space-between;
+}
+
+.shelf > *{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+}
+
+button:hover{
+    background-color: #993333;
+}
+
+button{
+    background-color: transparent;
+    border-style: none;
+}
+
+.shelf{
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(4, 200px);
+    grid-template-rows: repeat(auto-fill, auto);
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap:10px;
+}
